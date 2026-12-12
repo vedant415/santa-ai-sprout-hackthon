@@ -1,0 +1,6 @@
+{
+  "name": "Santa's Workshop AI",
+  "description": "Three Elves. Three Opinions. One Perfect Gift. An interactive Christmas gift recommendation platform powered by Google's Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
